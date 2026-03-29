@@ -1,10 +1,3 @@
-# DevOps Runbooks
+# Space Telemetry Processing
 
-Operational runbooks for infrastructure management, incident response, and deployment procedures. These documents are the source of truth for on-call engineers.
-
-## Runbooks
-
-- [Incident Response](incident-response.md)
-- [Database Operations](database-ops.md)
-- [Kubernetes Troubleshooting](kubernetes.md)
-- [Monitoring & Alerting](monitoring.md)
+Documentation for the satellite telemetry data processing pipeline. Covers data ingestion, signal processing, orbit determination, and anomaly detection.
